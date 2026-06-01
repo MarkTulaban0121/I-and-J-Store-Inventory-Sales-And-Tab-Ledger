@@ -19,7 +19,7 @@ public class LoginWindow extends Application {
     public void start(Stage primaryStage) {
         primaryStage.setTitle("I & J Store - Login");
 
-        ImageView bgImage = new ImageView(new Image("file:src/resources/ijbg.png"));
+        ImageView bgImage = new ImageView(new Image(getClass().getResource("/resources/ijbg.png").toExternalForm()));
         bgImage.setFitWidth(540);
         bgImage.setFitHeight(600);
         bgImage.setPreserveRatio(true);
@@ -35,7 +35,7 @@ public class LoginWindow extends Application {
                 new BackgroundFill(Color.web("#C28A1A"), CornerRadii.EMPTY, Insets.EMPTY)
         ));
 
-        ImageView logo = new ImageView(new Image("file:src/resources/ijlogo.png"));
+        ImageView logo = new ImageView(new Image(getClass().getResource("/resources/ijlogo.png").toExternalForm()));
         logo.setPreserveRatio(true);
 
         Label titleLabel = new Label("I & J Store");

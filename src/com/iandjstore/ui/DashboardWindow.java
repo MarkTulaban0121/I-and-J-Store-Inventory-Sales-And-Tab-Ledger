@@ -70,7 +70,7 @@ public class DashboardWindow extends Application {
         sidebar.setStyle("-fx-background-color: #8A5A00;");
         sidebar.setAlignment(Pos.TOP_CENTER);
 
-        ImageView logo = new ImageView(new Image("file:src/resources/ijlogo.png"));
+        ImageView logo = new ImageView(new Image(getClass().getResource("/resources/ijlogo.png").toExternalForm()));
         logo.setFitWidth(120);
         logo.setFitHeight(120);
         logo.setPreserveRatio(true);
